@@ -1,0 +1,65 @@
+[
+  {
+    "ContainingType": "TareasAPI.Controllers.TareasController",
+    "Method": "Agregar",
+    "RelativePath": "api/Tareas/AgregarTarea",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TareasAPI.Controllers.TareasController\u002BTareaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TareasAPI.Controllers.TareasController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Tareas/EliminarTarea/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TareasAPI.Controllers.TareasController",
+    "Method": "Lista",
+    "RelativePath": "api/Tareas/ListaTareas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TareasAPI.Controllers.TareasController",
+    "Method": "Modificar",
+    "RelativePath": "api/Tareas/ModificarTarea/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "TareasAPI.Controllers.TareasController\u002BTareaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
